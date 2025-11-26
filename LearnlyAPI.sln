@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LearnlyAPI", "LearnlyAPI.csproj", "{F3700A32-184C-44FC-961D-DE14DAE332CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F3700A32-184C-44FC-961D-DE14DAE332CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3700A32-184C-44FC-961D-DE14DAE332CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3700A32-184C-44FC-961D-DE14DAE332CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3700A32-184C-44FC-961D-DE14DAE332CF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7642AE45-5BF5-4D04-8470-3632AC3001A6}
+	EndGlobalSection
+EndGlobal

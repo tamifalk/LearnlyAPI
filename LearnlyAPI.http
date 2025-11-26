@@ -1,0 +1,6 @@
+@LearnlyAPI_HostAddress = http://localhost:5036
+
+GET {{LearnlyAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
